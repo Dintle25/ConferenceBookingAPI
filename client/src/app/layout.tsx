@@ -46,9 +46,9 @@ export default async function RootLayout({
               {session ? (
                 <div className="flex items-center gap-3">
                   <span className="text-sm text-gray-500">
-                    {session.user.name}
+                    {session?.user?.name}
                     <span className="ml-1 rounded bg-gray-100 px-1.5 py-0.5 text-xs">
-                      {session.user.role}
+                      {session?.user?.role}
                     </span>
                   </span>
                   <form action={async () => { "use server"; await signOut({ redirectTo: "/" }); }}>
